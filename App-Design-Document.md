@@ -39,7 +39,16 @@ For now, our target audiences are students(especially NTU & NTUST) based in Gong
 ### Technical
 
 #### Screens
-* [list the different screens used in the app]
+* Login/Signup page
+* Main page
+* Detailed restaurant page(from Main)
+* Detailed restaurant page(from Collecting tableView page)
+* Detailed restaurant page(from HaveBeen tableView page)
+* Advanced search page
+* Collecting tableView page
+* Rating tableView page
+* HaveBeen tableView page
+* Rating page
 
 #### External services
 * [list which APIs or external services will your app use?]
