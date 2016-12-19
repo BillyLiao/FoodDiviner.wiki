@@ -30,7 +30,7 @@ For now, our target audiences are students(especially NTU & NTUST) based in Gong
 2. A restaurant will jump out
 3. Swipe left/right/top to decide if you are interested or not(even take it)
 4. We will help you collect the restaurants you liked before
-PS. Also providing advanced search to help us provide better service
+5. Also providing advanced search to help us provide better service
 
 [Back to top ^](#)
 
