@@ -23,10 +23,14 @@
 Food Diviner is an App that solve a daily problem(especially for college students in Taiwan) that is "What are we going to have for lunch/dinner". We try to offer the most concise suggestions to users by designing mechanics and "observing" users' behavior(Supervised learning) in the App. The more often they use Food Diviner, the more concise our predictions are!
 
 #### Audience
-[who is this app targeting?]
+For now, our target audiences are students(especially NTU & NTUST) based in GongGuan because we only provide restaurants nearby.
 
 #### Experience
-[how will your users interact with this app?]
+1. Sign up and log in via Facebook or email/password
+2. A restaurant will jump out
+3. Swipe left/right/top to decide if you are interested or not(even take it)
+4. We will help you collect the restaurants you liked before
+PS. Also providing advanced search to help us provide better service
 
 [Back to top ^](#)
 
