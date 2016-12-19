@@ -20,7 +20,7 @@
 ### App Design
 
 #### Objective
-[explain the goal of the app]
+Food Diviner is an App that solve a daily problem(especially for a college students in Taiwan) that is "What are we going to have for lunch/dinner". We try to offer the most concise suggestions to users by designing a mechanic and "observing" users' behavior(Supervised learning) in the App. The more often they use the Food Diviner, the more concise our predictions are!
 
 #### Audience
 [who is this app targeting?]
