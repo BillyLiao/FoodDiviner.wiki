@@ -51,7 +51,18 @@ For now, our target audiences are students(especially NTU & NTUST) based in Gong
 * Rating page
 
 #### External services
-* [list which APIs or external services will your app use?]
+* Pods
+  * TETinderPageView
+  * AFNetworking
+  * SwiftyJSON
+  * HCSStarRatingView
+  * NVActivityIndicatorView
+  * RealmSwift
+  * DeviceKit
+  * ZLSwipeableViewSwift
+  * Firebase/Core
+  * Firebase/Database
+  * Firebase/Auth
 
 #### Views, View Controllers, and other Classes
 * Views
