@@ -66,42 +66,31 @@ For now, our target audiences are students(especially NTU & NTUST) based in Gong
 
 #### Views, View Controllers, and other Classes
 * Views
-  * [list all views you will need]
+  * RestaurantView
+  * RateTableViewCell
+  * CollectionTableViewCell
+  * BeenTableViewCell
+  * CustomizedButton
+  * MainButton
+  * TextField
+  * StickerImageView
+  * MultilineLabel
+
 * View Controllers
-  * [list all view controllers you will need]
+  * LoginViewController
+  * ViewController
+  * DetailRestaurantViewController
+  * AdvanceSearchViewController
+  * CollectionViewController
+  * RatingViewController
+
 * Other Classes
-  * [list any other classes you will need]
+  * APIManager
+  * TrialHelper
+  * RealmHelper
+  * DeviceHelper
 
 #### Data models
-* [list all Parse data models your app will need]
-
-[Back to top ^](#)
-
----
-
-### MVP Milestones
-[The overall milestones of first usable build, core features, and polish are just suggestions, plan to finish earlier if possible. The last 20% of work tends to take about as much time as the first 80% so do not slack off on your milestones!]
-
-#### Week 1
-_planing your app_
-* [goals for the week]
-
-#### Week 2
-_finishing a usable build_
-* [goals for the week, should be finishing a usable app]
-
-#### Week 3
-* [goals for the week]
-
-#### Week 4
-* [goals for the week, should be finishing all core features]
-
-#### Week 5
-_starting the polish_
-* [goals for the week]
-
-#### Week 6
-_submitting to the App Store_
-* [goals for the week, should be finishing the polish -- demo day on Saturday!]
+* Restaurant
 
 [Back to top ^](#)
