@@ -85,9 +85,13 @@ For now, our target audiences are students(especially NTU & NTUST) based in Gong
 
 * Other Classes
   * APIManager
+: Powered by Alamofire & SwifyJSON. All of the HTTPRequest of Food Diviner is performed by APIManager except those are related to FIRAuth. Provide a set of delegates which is used in viewController to send results of HTTPRequest to viewController for executing cooresponding actions like updating or re-send the request....
   * TrialHelper
+: Check and perform cooresponding actions when actions we want to help users go throught performed by users for the first time.
   * RealmHelper
+: Powered by RealmSwift, save & update the data in local. The images of restaurants are not saved in local, we only saved restaurant_id, and using restaurant_id to request the images.
   * DeviceHelper
+: Check the screen size of devices and return the classification of the device(e.g. iphone5Family)
 
 #### Data models
 * Restaurant
