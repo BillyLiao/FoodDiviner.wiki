@@ -91,5 +91,23 @@ For now, our target audiences are students(especially NTU & NTUST) based in Gong
 
 #### Data models
 * Restaurant
+  * var address: String!
+  * var cuisine: String!
+  * var name: String!
+  * var order: String!
+  * var phone: String?
+  * var price: String!
+  * var scenario: String!
+  * var time: String?
+  * var restaurant_id: NSNumber!
+  * var tags: String!
+  * var photo: NSData?
+  * var image_id: String?
+  * var avgRating: NSNumber!
+  * var userRating: NSNumber!
+  * var lastBeenDate: NSDate!
+  * var collectTime: NSNumber!
+  * var beenTime: NSNumber!
+  * var status: NSNumber!
 
 [Back to top ^](#)
