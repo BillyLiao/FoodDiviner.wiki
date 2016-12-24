@@ -71,7 +71,7 @@ For now, our target audiences are students(especially NTU & NTUST) based in Gong
 
 * View Controllers
   * LoginViewController
-test
+: Integrate email/password & Facebook log in. Powered the authorization system by Firebase.
   * ViewController
   * DetailRestaurantViewController
   * AdvanceSearchViewController
