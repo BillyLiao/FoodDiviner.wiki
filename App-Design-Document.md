@@ -71,6 +71,7 @@ For now, our target audiences are students(especially NTU & NTUST) based in Gong
 
 * View Controllers
   * LoginViewController
+test
   * ViewController
   * DetailRestaurantViewController
   * AdvanceSearchViewController
