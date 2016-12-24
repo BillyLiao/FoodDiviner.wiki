@@ -71,12 +71,17 @@ For now, our target audiences are students(especially NTU & NTUST) based in Gong
 
 * View Controllers
   * LoginViewController
-: Integrate email/password & Facebook log in. Powered the authorization system by Firebase.
+: Integrate email/password & Facebook log in. The authorization is powered by Firebase.
   * ViewController
+: The main view controller of Food Diviner. The restaurant card will be recommended in this viewController, then users can choose to swipe left/right/up(or press buttons below). If you have never signed up before, the first five cards is stored premanantly in local to help us initialize the user's model. Which means, your signed up process will be finished if and only if the first 5 cards are all swiped.
   * DetailRestaurantViewController
+: Once users tap on restaurant cards or tableViewCell for more information, DetailRestaurantViewController will show up! We provide information like open time, address, distance from user, price ... and so on. More, there are three kinds of button sets since we want the button sets are different between each other if users enter the DetailRestaurantViewController in different ways(e.g. button sets via main & liked is different)
   * AdvanceSearchViewController
+: Users can set some filters here to help them get better experience(more accurate our predictions are) when using Food Diviner! Once weather & transportation are selected, you can't cancel them unless you click clear button. Settings of the filter will be saved in NSUserdefaults() automatically when leaving AdvanceSearchViewController if the settings are complete.
   * CollectionViewController
+: There are three tableViews in CollectionViewController, which are CollectTableView, JudgeTableView, BeenTableView. The dataSource of CollectTV is the restaurants that user liked before. The dataSource of JudgeTV is the restaurants that user went before but not rate it yet. The dataSource of BeenTV is the restaurants that user have been before and already rated it! 
   * RatingViewController
+: When user selects the cell in JudgeTV, RatingViewController will jump out and ask user to rate!
 
 * Other Classes
   * APIManager
